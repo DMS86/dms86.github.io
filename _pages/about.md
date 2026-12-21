@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Lecturer at <a href='https://experts.swinburne.edu.au/6927-diego-munoz'>Swinburne University of Technology.</a>
+subtitle: Senior Lecturer at <a href='https://academics.rmit.edu.au/diego-munoz'>RMIT University.</a>
 
 profile:
   align: right
@@ -29,8 +29,8 @@ announcements:
 
 Welcome to my homepage. Feel free to reach out if you are interested in a research collaboration. You can find my socials at the bottom of this page.
 
-I am a Lecturer in Communication Design at the School of Design and Architecture at [Swinburne University of Technology](https://experts.swinburne.edu.au/6927-diego-munoz). I received my PhD in Human-Computer Interaction at Queensland University of Technology.
+I am a Senior Lecturer in Human-Computer Interaction at the School of Computing Technologies at [RMIT University](https://academics.rmit.edu.au/diego-munoz). I received my PhD in Human-Computer Interaction at Queensland University of Technology.
 
-My research focuses on understanding people's practices and lived experience to design and develop technology that benefits their eveyday lives. I have a particular interest in using participatory and co-design methodologies that encourage people to voice their technology goals and needs.
+My aim as a researcher is to design technologies that increase well-being. My research focuses on understanding people's practices and lived experience to design and develop technology that benefits their eveyday lives. I have a particular interest in using participatory and co-design methodologies that encourage people to voice their technology goals and needs.
 
 My main topics of interest are ageing, working with underrepresented groups, and finding positive uses of emerging technologies (including AI) in varied settings.
